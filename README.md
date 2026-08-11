@@ -1,2 +1,3 @@
 # radzaaajaa
-yes baby
+latihan
+print (helo word)
